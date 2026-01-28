@@ -1,0 +1,23 @@
+body {
+    background-color: cyan;
+    margin: 0;
+    text-align: center;
+}
+
+ul {
+    display: flex;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+li {
+    background-color: #6f92cb;
+    padding: 20px;
+    width: 100%;
+    text-align: center;
+}
+
+li:hover {
+    background-color: red;
+}
